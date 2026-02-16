@@ -61,18 +61,23 @@ driver.get("https://www.saucedemo.com/")
 driver.maximize_window()
 
 userNames = [
-    ''
+'standard_user',
+'locked_out_user',
+'noor',
+'problem_user',
+'performance_glitch_user',
+'error_user',
+'visual_user'
 ]
-password = ''
-
+password = 'secret_sauce'
 for user in userNames:
     userNameData = driver.find_element(By.ID, 'user-name')
     passwordData = driver.find_element(By.ID, 'password')
     button = driver.find_element(By.ID, 'login-button')
-
-    userNameData.clear()
     passwordData.clear()
-
+    userNameData.clear()
+    time.sleep(2)
+    passwordData.clear()
     userNameData.send_keys(user)
     passwordData.send_keys(password)
     button.click()

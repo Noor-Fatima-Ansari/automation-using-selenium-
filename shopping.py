@@ -211,18 +211,7 @@ success_msg = wait.until(
 )
 
 assert "Your order on My Shop is complete" in success_msg.text
-print("Order placed successfully ✅")
-
-
-
-
-
-
-
-
-   
-
-
+print("Order placed successfully")
 
 
 driver.quit()
